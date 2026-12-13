@@ -3,7 +3,7 @@
 
 package:
   name: r-learnbayes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7ae3458c64b426b7a753bf0613dc1e6eebccddcadbea9e86687ab2312861d192
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
